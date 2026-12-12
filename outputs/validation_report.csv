@@ -1,0 +1,12 @@
+stage,field,rule,violations
+raw,plan_id,required,5
+raw,plan_id,allowed,7
+raw,contract,allowed,1136
+raw,tenure_months,required,90
+raw,tenure_months,min,3
+raw,tenure_months,max,3
+raw,monthly_charges_inr,required,60
+raw,monthly_charges_inr,min,8
+raw,support_calls_30d,required,25
+raw,ALL,rows_with_any_violation,1255
+clean,ALL,rows_with_any_violation,0
